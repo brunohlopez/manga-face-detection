@@ -1,0 +1,13 @@
+# PyTorch version (04_mask_rcnn_pytorch.ipynb)
+torch
+torchvision
+numpy
+pillow
+matplotlib
+
+# Preprocessing notebooks
+pandas
+opencv-python
+
+# The original Keras version (03) used the Matterport Mask R-CNN
+# (github.com/matterport/Mask_RCNN), which needs TensorFlow 1.x.

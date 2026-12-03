@@ -1,0 +1,11 @@
+# Data and weights stay local (manga pages are not redistributed)
+data/
+weights/
+*.h5
+*.pth
+*.pt
+
+.ipynb_checkpoints/
+__pycache__/
+.env
+.venv/
